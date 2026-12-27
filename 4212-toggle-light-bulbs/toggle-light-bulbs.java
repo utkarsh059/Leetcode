@@ -2,7 +2,7 @@ class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
         ArrayList<Integer> ans= new ArrayList<>();
         int n=bulbs.size();
-        int count=1;
+        int count=0;
         for(int i=0;i<n; i++){
             count=0;
            for(int j=0; j<n; j++){
